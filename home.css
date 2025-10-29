@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #f9f9fb;
+  color: #0e1420;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  height: 70px;
+}
+
+/* Left section */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Logo */
+
+.logo img {
+  height: 40px;
+  display: block;
+}
+
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+/* Right section */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Go PRO button */
+.pro-btn {
+  background-color: #ffa500;
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  font-weight: 700;
+  font-size: 20px;     
+  padding: 14px 28px; 
+ 
+}
+
+.pro-btn:hover {
+  background-color: #e69a00;
+}
+
+/* Icon counts */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  font-size: 16px;
+}
+
+.icons span {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cube-icon {
+  color: #9b51e0;
+}
+
+/* Profile image */
+.profile img {
+  height: 38px;
+  width: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+}
+
+.profile img:hover {
+  border: 2px solid #007bff;
+}
